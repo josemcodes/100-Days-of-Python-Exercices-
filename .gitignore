@@ -1,0 +1,21 @@
+
+.venv/
+.venv-*/
+venv/
+env/
+
+
+__pycache__/
+*.pyc
+
+.env
+
+.idea/
+.vscode/
+
+# Dados pessoais gerados pelo Password Manager
+Password_manager_GUI/save_inputs.json
+Password_manager_GUI/save_inputs.txt
+
+# Progresso pessoal no Flashcards(o programa recria a partir de french_words.csv)
+flashcards/data/words_to_learn.csv
